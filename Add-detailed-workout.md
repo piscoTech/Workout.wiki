@@ -1,5 +1,3 @@
-#Add detailed workout
-
 In order to add support to details to a new workout type follow these steps:
 
 1. In `Main.swift` add additional `HKObjectType`s to `healthReadData` as appropriate;
