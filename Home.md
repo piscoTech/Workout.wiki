@@ -7,6 +7,8 @@ The following workout types currently support minute-by-minute details with spec
 - **Running:** pace, heart rate, step count
 - **Swimming:** speed, heart rate, stroke count (only on iOS 10 and later)
 
+Workout load data in SI units but support different prefixes for distances, if a workout type needs prefixes different from kilo- (the default) create a dedicated subclass as specified [[here|Add-detailed-workout]] following only point 4.i., 5. and 6. 
+
 ##Settings & Troubleshooting 
 _For compile time setup please refer to [README.md](https://github.com/piscoTech/Workout/blob/master/README.md)_
 
