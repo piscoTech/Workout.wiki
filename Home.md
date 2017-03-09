@@ -1,6 +1,8 @@
 Workout is able to export any workout saved in the Health app to a CSV file with date and time of the workout, heart rate, distance, speed and pace (if available) and a minute-by-minute break up of the data for supported workouts.
 
 ##Detailed workouts
+_Refer to [[this guide|Add-detailed-workout]] to add other workout types_
+
 The following workout types currently support minute-by-minute details with specified data:
 - **Running:** pace, heart rate, step count
 - **Swimming:** speed, heart rate, stroke count (only on iOS 10 and later)
