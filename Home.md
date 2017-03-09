@@ -1,5 +1,3 @@
-#Workout - CSV Exporter
-
 Workout is able to export any workout saved in the Health app to a CSV file with date and time of the workout, heart rate, distance, speed and pace (if available) and a minute-by-minute break up of the data for supported workouts.
 
 ##Detailed workouts
