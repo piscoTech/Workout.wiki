@@ -8,6 +8,6 @@ In order to add support to details to a new workout type follow these steps:
   1. Call `self.setLengthPrefixFor(distance: _, speed: _, pace: _)` if the workout needs different units from kilometers for distance, speed and pace;
   2. Call `self.addDetails(_)` passing an array of the desired details and order, time will be automatically added as the first;
   3. For each additional data required by the workout call `self.addRequest(for: _, withUnit: _, andTimeType: _, searchingBy: _)` specifying which data to load and its unit, whether to treat the data as single point in time, i.e. heart rate, or a value for a certain duration, i.e. distance, and how to query for the data, by time of the workout or only data explicitly linked to the workout;
-    - **Note:** when loading distance data (`.distanceWalkingRunning` and `.distanceSwimming`) specify `.meter()` as unit and use `self.setLengthPrefixFor()` to specify desired prefixes;
+    - **Note:** when loading distance data (`.distanceWalkingRunning`, `.distanceSwimming` or others) specify `.meter()` as unit and use `self.setLengthPrefixFor()` to specify desired prefixes;
 5. Update the factory method `Workout.workoutFor(raw: _, delegate: _)` with a case for the new workout, note that a single class can be used to handle multiple workout types;
 6. Enjoy!
