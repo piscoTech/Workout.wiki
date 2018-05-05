@@ -4,7 +4,7 @@ Workout is able to export any workout saved in the Health app to a CSV file with
 _Refer to [[this guide|Add-detailed-workout]] to add other workout types_
 
 The following workout types currently support minute-by-minute details with specified data:
-- **Running:** pace, heart rate, step count
+- **Running & Walking:** pace, heart rate, step count
 - **Swimming:** speed, heart rate, stroke count (only on iOS 10 and later)
 
 Workout load data in SI units but support different prefixes for distances, if a workout type needs prefixes different from kilo- (the default) create a dedicated subclass as specified [[here|Add-detailed-workout]] following only point 4.i., 5. and 6. 
