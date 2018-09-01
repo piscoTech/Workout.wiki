@@ -7,7 +7,7 @@ The following workout types currently support minute-by-minute details with spec
 - **Running & Walking:** pace, heart rate, step count
 - **Swimming:** speed, heart rate, stroke count (only on iOS 10 and later)
 
-Workout load data in SI units but support different prefixes for distances, if a workout type needs prefixes different from kilo- (the default) create a dedicated subclass as specified [[here|Add-detailed-workout]] following only point 4.i., 5. and 6. 
+Workout load data in SI units but support different prefixes for distances, if a workout type needs prefixes different from kilo- (the default) create a dedicated subclass as specified [[here|Add-detailed-workout]] following only point 3.i., 4. and 5. 
 
 ## More data
 Besides general data and minute-by-minute details, each instance of `Workout` can process the same or additional data in other ways thanks to instances of the `AdditionalDataProcessor` protocol and present it with instances  of the `AdditionalDataProvider` protocol.
