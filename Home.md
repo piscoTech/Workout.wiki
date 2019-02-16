@@ -31,7 +31,7 @@ The app behaviour can be changed by configuring global and static variables:
     - `adsPublisherID`: AdMob publisher ID
     - `adsAppID`:  AdMob app ID
     - `adsUnitID`: AdMob ad unit ID
-  - `maxPace`: Max allowed pace in seconds per kilometer, greater values will be considered `nil` as non relevant because they are too big.
+  - `maxPace`: No longer available, configure each workout subclass individually.
 - Class `RunningHeartZones`:
   - `defaultZones`: The default heart zones, the numbers (at least two) are the lower thresholds of the zones, the same you can edit from the settings inside the app.
   - `maxInterval`: The maximum interval between two data point for heart rate for them to be considered valid. A time interval lower or equal than this will be included in the appropriate heart zone, any higher and it will be discarded.
