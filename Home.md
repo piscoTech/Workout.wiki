@@ -26,11 +26,6 @@ Health data is loaded from all sources but since both Apple Watch and iPhone rec
 The app behaviour can be changed by configuring global and static variables:
 - File `Main.swift`:
   - `healthReadData`: List of type to be read in order to display data correctly for workouts.
-  - `adsEnable`: Display ads override, set this variable to `false` to always hide ads. If this is set to `true` ads will be displayed and hidden accordingly to In-App purchase.
-  - Ads:
-    - `adsPublisherID`: AdMob publisher ID
-    - `adsAppID`:  AdMob app ID
-    - `adsUnitID`: AdMob ad unit ID
   - `maxPace`: No longer available, configure each workout subclass individually.
 - Class `RunningHeartZones`:
   - `defaultZones`: The default heart zones, the numbers (at least two) are the lower thresholds of the zones, the same you can edit from the settings inside the app.
